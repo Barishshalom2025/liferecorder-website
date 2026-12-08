@@ -41,6 +41,7 @@ Key facts:
 - [A voice recorder that works backwards](https://liferecorderapp.com/voice-recorder-that-works-backwards/)
 - [Save an idea after you said it](https://liferecorderapp.com/save-an-idea-after-you-said-it/)
 - [Baby's first words recorder](https://liferecorderapp.com/baby-first-words-recorder/)
+- [Voice recorder for co-parents](https://liferecorderapp.com/voice-recorder-for-co-parents/): separated/divorced parents keep a dated record of handoffs and agreements after they happen; consent-law note; Drive backup in one zip; available in 30 languages
 - [Always-on background voice recorder for Android](https://liferecorderapp.com/always-on-voice-recorder-android/): runs in the background all day, keeps only the last hour, does not record phone calls, how to stop Android killing it
 - [Always-on background voice recorder for iPhone](https://liferecorderapp.com/always-on-voice-recorder-iphone/): listens with the screen locked, the orange dot, widget/Live Activity/Control Center, what ends it on iOS
 - [Record a lecture after it ended](https://liferecorderapp.com/record-lecture-after/)
