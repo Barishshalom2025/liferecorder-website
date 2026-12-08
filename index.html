@@ -194,6 +194,7 @@ h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:14px}
 .uc h3{font-size:17px;margin-bottom:6px}
 .uc p{color:var(--dim);font-size:14px}
 .uc .more{display:inline-block;margin-top:10px;color:var(--end);font-size:13.5px;font-weight:600}
+/* 9 cards: on the 4-column width the 9th would sit alone - make it a full-width row (2026-12-08). */@media (min-width:1080px){.uc a:nth-child(9):last-child{grid-column:1/-1}}
 .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .review{background:rgba(255,255,255,.04);border:1.5px solid rgba(255,255,255,.14);
   border-radius:16px;padding:24px;display:flex;flex-direction:column}
@@ -393,6 +394,8 @@ footer .links{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px 20px}@media 
         <p>A background recorder that listens all day and keeps only the hour you might still need.</p><span class="more">How it works →</span></a>
       <a href="record-the-last-hour-of-audio/"><span class="emoji">🕐</span><h3>The last hour, remembered</h3>
         <p>How the rolling buffer keeps an hour on your phone — and nothing anywhere else.</p><span class="more">How it works →</span></a>
+      <a href="voice-recorder-for-co-parents/"><span class="emoji">🤝</span><h3>Co-parenting, on the record</h3>
+        <p>A tense handoff, a plan that “changed”. Save what was actually said, with the date and time.</p><span class="more">How it works →</span></a>
     </div>
   </div>
 </section>
@@ -517,6 +520,7 @@ footer .links{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px 20px}@media 
       <a href="always-on-voice-recorder-iphone/">Always-on recorder (iPhone)</a>
       <a href="voice-recorder-that-works-backwards/">Works backwards</a>
       <a href="save-an-idea-after-you-said-it/">For ideas</a>
+      <a href="voice-recorder-for-co-parents/">For co-parents</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
     </div>
